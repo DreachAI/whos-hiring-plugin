@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "whos-hiring": { "type": "http", "url": "https://hiring.dreach.ai/mcp" }
+  }
+}

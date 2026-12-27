@@ -1,0 +1,6 @@
+{
+  "name": "dreach",
+  "owner": { "name": "Dreach", "url": "https://dreach.ai" },
+  "description": "Plugins by Dreach.",
+  "plugins": [{ "name": "whos-hiring", "source": "./", "description": "Find US companies hiring in IT, engineering, trades, light industrial and accounting. Free, no account." }]
+}
