@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.dreach/whos-hiring",
+  "name": "ai.dreach.hiring/whos-hiring",
   "title": "Who's Hiring",
   "description": "Find US companies hiring for a role or in a state, and how long each job has been open. Free.",
   "version": "1.0.0",
