@@ -1,7 +1,7 @@
 {
   "name": "whos-hiring",
   "displayName": "Who's Hiring",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find US companies hiring in IT, engineering, trades, light industrial, accounting and healthcare, from their own career pages. Free, no account.",
   "author": { "name": "Dreach", "url": "https://dreach.ai" },
   "homepage": "https://hiring.dreach.ai/claude",

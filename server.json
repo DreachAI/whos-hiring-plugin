@@ -3,7 +3,7 @@
   "name": "ai.dreach.hiring/whos-hiring",
   "title": "Who's Hiring",
   "description": "Find US companies hiring for a role or in a state, and how long each job has been open. Free.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://hiring.dreach.ai/claude",
   "remotes": [{ "type": "streamable-http", "url": "https://hiring.dreach.ai/mcp" }]
 }
