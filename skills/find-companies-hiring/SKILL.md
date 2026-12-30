@@ -5,7 +5,7 @@ description: Finds US companies that are hiring for a role or in a state, and tu
 
 # Find companies hiring
 
-Use the `search_hiring` tool from the whos-hiring server. The list covers IT, engineering, trades, light industrial and accounting jobs in the US, and is updated daily.
+Use the `search_hiring` tool from the whos-hiring server. The list covers IT, engineering, trades, light industrial, accounting and healthcare jobs in the US, and is updated daily.
 
 ## Search
 
@@ -32,4 +32,4 @@ Only report what the tool returned. It has no phone numbers, emails, pay or hiri
 
 ## If the tool is missing
 
-Ask the person to add `https://hiring.dreach.ai/mcp` as a connector; it needs no sign-in. Until then, any page can be read on the web: `https://hiring.dreach.ai/engineering/texas?q=controls+engineer`. The fields are `it`, `engineering`, `trades`, `light-industrial` and `accounting`.
+Ask the person to add `https://hiring.dreach.ai/mcp` as a connector; it needs no sign-in. Until then, any page can be read on the web: `https://hiring.dreach.ai/engineering/texas?q=controls+engineer`. The fields are `it`, `engineering`, `trades`, `light-industrial`, `accounting` and `healthcare`.
