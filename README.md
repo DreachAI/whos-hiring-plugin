@@ -1,6 +1,6 @@
 # Who's Hiring for Claude
 
-Ask Claude which US companies are hiring, and it searches [Who's Hiring](https://hiring.dreach.ai): open jobs in IT, engineering, trades, light industrial and accounting, from the companies' own career pages, updated daily. Free, with no account.
+Ask Claude which US companies are hiring, and it searches [Who's Hiring](https://hiring.dreach.ai): open jobs in IT, engineering, trades, light industrial, accounting and healthcare, from the companies' own career pages, updated daily. Free, with no account.
 
 ## Install
 
